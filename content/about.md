@@ -1,7 +1,7 @@
 ---
 title: "About"
 date: 2026-08-17
-description: "M Sidik Augi Rahmat — Dance of the Compilers."
+description: "M Sidik Augi Rahmat — Apocalypse Is Brewing."
 ---
 
 I am **M Sidik Augi Rahmat**.

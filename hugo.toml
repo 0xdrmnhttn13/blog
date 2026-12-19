@@ -1,11 +1,10 @@
 baseURL = 'https://0xdrmnhttn13.github.io/dance-of-the-compilers/'
-title = 'Dance of the Compilers'
+title = 'Apocalypse Is Brewing'
 disableKinds = ['taxonomy', 'term']
 
 enableRobotsTXT = true
 
 [params]
-  description = 'From algebra to silicon.'
   author = 'M Sidik Augi Rahmat'
   subtitle = 'To arrive where we started, and know the machine for the first time.'
   googleSiteVerification = 'UpGRUFcsNb-hjzsX6PQLmsr1Brd9DvUK4s8AItJO0WA'
