@@ -7,7 +7,8 @@
   <meta name="author" content="{{ .Site.Params.author }}">
   <title>{{ if .IsHome }}{{ .Site.Title }} — {{ .Site.Params.author }}{{ else }}{{ .Title }} · {{ .Site.Title }}{{ end }}</title>
   <link rel="canonical" href="{{ .Permalink }}">
-  <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
+  {{ $styleVersion := readFile "static/css/style.css" | sha256 }}
+  <link rel="stylesheet" href="{{ "css/style.css" | relURL }}?v={{ $styleVersion }}">
   {{ $noop := .WordCount }}
   {{ if .Page.Store.Get "hasMath" }}
   <link rel="stylesheet" href="{{ "katex/katex.min.css" | relURL }}">
@@ -43,6 +44,6 @@
     </nav>
   </header>
   <main>{{ block "main" . }}{{ end }}</main>
-  <footer>&copy; {{ now.Year }} M Sidik Augi Rahmat · A personal book, written and revised in public.</footer>
+  <footer>&copy; {{ now.Year }} M Sidik Augi Rahmat</footer>
 </body>
 </html>

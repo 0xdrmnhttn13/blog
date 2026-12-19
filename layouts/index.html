@@ -1,18 +1,13 @@
 {{ define "main" }}
-<section class="hero">
-  <p class="eyebrow">A PERSONAL BOOK</p>
-  <h1>{{ .Site.Title }}</h1>
-  <p class="lede">I learn.</p>
-</section>
-<section>
-  <h2>Writing</h2>
-  <div class="post-list">
-  {{ range where .Site.RegularPages "Section" "posts" }}
-    <article>
-      <time>{{ .Date.Format "2006-01-02" }}</time>
-      <div><a href="{{ .RelPermalink }}">{{ .Title }}</a><p>{{ .Description }}</p></div>
-    </article>
+<section class="posts-index">
+  <h1>Posts</h1>
+  <ul>
+  {{ range (where .Site.RegularPages "Section" "posts").ByDate.Reverse }}
+    <li>
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
+      <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+    </li>
   {{ end }}
-  </div>
+  </ul>
 </section>
 {{ end }}
