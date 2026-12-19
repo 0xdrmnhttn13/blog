@@ -1,4 +1,4 @@
-baseURL = 'https://0xdrmnhttn13.github.io/dance-of-the-compilers/'
+baseURL = 'https://0xdrmnhttn13.github.io/blog/'
 title = 'Apocalypse Is Brewing'
 disableKinds = ['taxonomy', 'term']
 
